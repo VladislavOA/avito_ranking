@@ -1,0 +1,10 @@
+{
+  "model": "b1_lambdarank",
+  "recipe": "all_groups_tfidf",
+  "day": 2,
+  "active_searches": 5958,
+  "ndcg10": 0.25695419261783137,
+  "delta_vs_raw": -0.024120685078156567,
+  "changed_top10_vs_raw": 0.985939288244591,
+  "runtime_seconds": 35.4
+}

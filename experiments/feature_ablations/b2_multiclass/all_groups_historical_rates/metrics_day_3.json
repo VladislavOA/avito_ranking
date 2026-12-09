@@ -1,0 +1,10 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "all_groups_historical_rates",
+  "day": 3,
+  "active_searches": 5938,
+  "ndcg10": 0.2806353912585515,
+  "delta_vs_raw": 0.01857468681939298,
+  "changed_top10_vs_raw": 0.9767772252882356,
+  "runtime_seconds": 19.2
+}

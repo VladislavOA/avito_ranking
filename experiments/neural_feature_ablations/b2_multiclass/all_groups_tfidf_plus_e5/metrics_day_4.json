@@ -1,0 +1,11 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "all_groups_tfidf_plus_e5",
+  "encoder": "e5",
+  "baseline_recipe": "all_groups_tfidf",
+  "day": 4,
+  "baseline_ndcg10": 0.2856254082281688,
+  "runtime_seconds": 23.2,
+  "active_searches": 6397,
+  "ndcg10": 0.29053079270220067
+}

@@ -1,0 +1,10 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "pctr",
+  "day": 2,
+  "active_searches": 5958,
+  "ndcg10": 0.25380614771293775,
+  "delta_vs_raw": -0.02726872998305021,
+  "changed_top10_vs_raw": 0.9812523843261213,
+  "runtime_seconds": 15.3
+}

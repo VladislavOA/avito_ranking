@@ -1,0 +1,10 @@
+{
+  "model": "b1_lambdarank",
+  "recipe": "item_revisit",
+  "day": 3,
+  "active_searches": 5938,
+  "ndcg10": 0.2670113537412125,
+  "delta_vs_raw": 0.004950649302053967,
+  "changed_top10_vs_raw": 0.981804272990547,
+  "runtime_seconds": 33.7
+}

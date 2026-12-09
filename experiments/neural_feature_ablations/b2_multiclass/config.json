@@ -1,0 +1,98 @@
+{
+  "model": "b2_multiclass",
+  "baseline_recipe": "all_groups_tfidf",
+  "original": {
+    "model": "b2_multiclass",
+    "params": {
+      "iterations": 500,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "random_seed": 42,
+      "thread_count": 6,
+      "verbose": false,
+      "allow_writing_files": false
+    },
+    "device": "GPU",
+    "cache": "b031c6be4036af0a",
+    "recipes": {
+      "pctr": [],
+      "pctr_context": [
+        "pctr_context"
+      ],
+      "price_age": [
+        "price_age"
+      ],
+      "lexical": [
+        "lexical"
+      ],
+      "numbers_models": [
+        "numbers_models"
+      ],
+      "item_revisit": [
+        "item_revisit"
+      ],
+      "category_preferences": [
+        "category_preferences"
+      ],
+      "search_context": [
+        "search_context"
+      ],
+      "lexical_numbers": [
+        "lexical",
+        "numbers_models"
+      ],
+      "all_groups": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context"
+      ],
+      "without_user_history": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "search_context"
+      ],
+      "all_groups_tfidf": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context",
+        "tfidf"
+      ],
+      "all_groups_historical_rates": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context",
+        "historical_rates"
+      ]
+    },
+    "fold_days": [
+      2,
+      3,
+      4
+    ],
+    "gap_days": 1,
+    "versions": {
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "pandas": "3.0.3"
+    }
+  },
+  "neural_cache": "12f4eeda3767aafe",
+  "variants": [
+    "e5",
+    "minilm"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "item_exposures",
+  "day": 4,
+  "encoder": "minilm",
+  "runtime_seconds": 25.2,
+  "active_searches": 6397,
+  "ndcg10": 0.29150088489645554
+}

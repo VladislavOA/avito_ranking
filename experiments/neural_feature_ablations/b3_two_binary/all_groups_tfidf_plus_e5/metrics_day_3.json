@@ -1,0 +1,12 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "all_groups_tfidf_plus_e5",
+  "encoder": "e5",
+  "baseline_recipe": "all_groups_tfidf",
+  "day": 3,
+  "baseline_ndcg10": 0.2813138148920626,
+  "runtime_seconds": 70.3,
+  "active_searches": 5938,
+  "ndcg10": 0.28718531235293815,
+  "ndcg10_action_only": 0.28698331083628803
+}

@@ -1,0 +1,12 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "all_groups_tfidf_plus_minilm",
+  "encoder": "minilm",
+  "baseline_recipe": "all_groups_tfidf",
+  "day": 4,
+  "baseline_ndcg10": 0.28345927497090984,
+  "runtime_seconds": 87.4,
+  "active_searches": 6397,
+  "ndcg10": 0.2916318033704882,
+  "ndcg10_action_only": 0.2920235392692746
+}

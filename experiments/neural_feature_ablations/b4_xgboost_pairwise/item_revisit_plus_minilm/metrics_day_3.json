@@ -1,0 +1,11 @@
+{
+  "model": "b4_xgboost_pairwise",
+  "recipe": "item_revisit_plus_minilm",
+  "encoder": "minilm",
+  "baseline_recipe": "item_revisit",
+  "day": 3,
+  "baseline_ndcg10": 0.26215263221323587,
+  "runtime_seconds": 21.2,
+  "active_searches": 5938,
+  "ndcg10": 0.26359001209355587
+}

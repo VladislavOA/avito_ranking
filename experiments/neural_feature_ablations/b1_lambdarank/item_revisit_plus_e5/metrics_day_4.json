@@ -1,0 +1,11 @@
+{
+  "model": "b1_lambdarank",
+  "recipe": "item_revisit_plus_e5",
+  "encoder": "e5",
+  "baseline_recipe": "item_revisit",
+  "day": 4,
+  "baseline_ndcg10": 0.2640854183629512,
+  "runtime_seconds": 27.6,
+  "active_searches": 6397,
+  "ndcg10": 0.26989688511548854
+}

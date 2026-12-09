@@ -1,0 +1,10 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "item_exposures",
+  "day": 4,
+  "encoder": "e5",
+  "runtime_seconds": 90.7,
+  "active_searches": 6397,
+  "ndcg10": 0.2905550041553411,
+  "ndcg10_action_only": 0.29084408579725235
+}

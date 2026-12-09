@@ -1,0 +1,10 @@
+{
+  "model": "b1_lambdarank",
+  "recipe": "price_age",
+  "day": 4,
+  "active_searches": 6397,
+  "ndcg10": 0.2529433323823394,
+  "delta_vs_raw": -0.010620284116982669,
+  "changed_top10_vs_raw": 0.9835464263257179,
+  "runtime_seconds": 33.1
+}

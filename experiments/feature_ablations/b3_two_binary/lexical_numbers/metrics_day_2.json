@@ -1,0 +1,11 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "lexical_numbers",
+  "day": 2,
+  "active_searches": 5958,
+  "ndcg10": 0.25326246587075524,
+  "delta_vs_raw": -0.02781241182523269,
+  "changed_top10_vs_raw": 0.98141588097444,
+  "runtime_seconds": 12.7,
+  "ndcg10_action_only": 0.25321847134089603
+}

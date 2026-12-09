@@ -1,0 +1,11 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "numbers_models",
+  "day": 4,
+  "active_searches": 6397,
+  "ndcg10": 0.2643823599874157,
+  "delta_vs_raw": 0.0008187434880936059,
+  "changed_top10_vs_raw": 0.966411653741354,
+  "runtime_seconds": 23.0,
+  "ndcg10_action_only": 0.26477357231943305
+}

@@ -1,0 +1,9 @@
+{
+  "model": "b4_xgboost_pairwise",
+  "recipe": "all_groups_historical_rates",
+  "day": 4,
+  "raw_ndcg10": 0.2635636164993221,
+  "runtime_seconds": 39.9,
+  "active_searches": 6397,
+  "ndcg10": 0.2593070860779081
+}

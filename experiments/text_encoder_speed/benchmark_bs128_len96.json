@@ -1,0 +1,87 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6",
+  "cuda": "12.8",
+  "precision": "fp16",
+  "dataset": "train.parquet",
+  "seed": 42,
+  "results": {
+    "e5": {
+      "model": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "inputs": 10000,
+      "batch_size": 128,
+      "max_length": 96,
+      "download_or_cache_seconds": 0.0028868999979749788,
+      "load_seconds": 1.1836900999987847,
+      "tokens_p50": 15.0,
+      "tokens_p95": 23.0,
+      "runs": [
+        {
+          "tokenize_seconds": 0.23019269999713288,
+          "inference_seconds": 1.014918500000931,
+          "total_seconds": 1.245111199998064,
+          "peak_cuda_allocated_mib": 301.55908203125
+        },
+        {
+          "tokenize_seconds": 0.2503099999994447,
+          "inference_seconds": 0.9957109999995737,
+          "total_seconds": 1.2460209999990184,
+          "peak_cuda_allocated_mib": 301.55908203125
+        },
+        {
+          "tokenize_seconds": 0.23339869999836083,
+          "inference_seconds": 1.008340100001078,
+          "total_seconds": 1.241738799999439,
+          "peak_cuda_allocated_mib": 301.55908203125
+        }
+      ],
+      "median": {
+        "tokenize_seconds": 0.23339869999836083,
+        "inference_seconds": 1.008340100001078,
+        "total_seconds": 1.245111199998064,
+        "peak_cuda_allocated_mib": 301.55908203125
+      },
+      "inputs_per_second": 8031.411170356149
+    },
+    "minilm": {
+      "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+      "inputs": 10000,
+      "batch_size": 128,
+      "max_length": 96,
+      "download_or_cache_seconds": 0.0012807999992219266,
+      "load_seconds": 0.8543443999988085,
+      "tokens_p50": 20.0,
+      "tokens_p95": 30.0,
+      "runs": [
+        {
+          "tokenize_seconds": 0.29460090000065975,
+          "inference_seconds": 1.213729200000671,
+          "total_seconds": 1.5083301000013307,
+          "peak_cuda_allocated_mib": 312.171875
+        },
+        {
+          "tokenize_seconds": 0.3453006000017922,
+          "inference_seconds": 1.2068394999987504,
+          "total_seconds": 1.5521401000005426,
+          "peak_cuda_allocated_mib": 312.171875
+        },
+        {
+          "tokenize_seconds": 0.3291291999994428,
+          "inference_seconds": 1.2059335999983887,
+          "total_seconds": 1.5350627999978315,
+          "peak_cuda_allocated_mib": 312.171875
+        }
+      ],
+      "median": {
+        "tokenize_seconds": 0.3291291999994428,
+        "inference_seconds": 1.2068394999987504,
+        "total_seconds": 1.5350627999978315,
+        "peak_cuda_allocated_mib": 312.171875
+      },
+      "inputs_per_second": 6514.391463342168
+    }
+  }
+}

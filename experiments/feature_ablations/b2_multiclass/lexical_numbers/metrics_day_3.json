@@ -1,0 +1,10 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "lexical_numbers",
+  "day": 3,
+  "active_searches": 5938,
+  "ndcg10": 0.2524798724525622,
+  "delta_vs_raw": -0.009580831986596292,
+  "changed_top10_vs_raw": 0.9534451669307689,
+  "runtime_seconds": 21.3
+}

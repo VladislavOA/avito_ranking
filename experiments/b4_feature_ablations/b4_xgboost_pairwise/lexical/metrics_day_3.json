@@ -1,0 +1,9 @@
+{
+  "model": "b4_xgboost_pairwise",
+  "recipe": "lexical",
+  "day": 3,
+  "raw_ndcg10": 0.2620607044391585,
+  "runtime_seconds": 48.7,
+  "active_searches": 5938,
+  "ndcg10": 0.2530172131360835
+}

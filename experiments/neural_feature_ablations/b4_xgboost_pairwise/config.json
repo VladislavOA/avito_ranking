@@ -1,0 +1,98 @@
+{
+  "model": "b4_xgboost_pairwise",
+  "baseline_recipe": "item_revisit",
+  "original": {
+    "model": "b4_xgboost_pairwise",
+    "params": {
+      "objective": "rank:pairwise",
+      "tree_method": "hist",
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "n_estimators": 400,
+      "random_state": 42,
+      "n_jobs": 6,
+      "lambdarank_pair_method": "topk",
+      "lambdarank_num_pair_per_sample": 13,
+      "enable_categorical": true,
+      "disable_default_eval_metric": true
+    },
+    "device": "GPU",
+    "version": "3.4.1",
+    "cache": "b031c6be4036af0a",
+    "recipes": {
+      "pctr": [],
+      "pctr_context": [
+        "pctr_context"
+      ],
+      "price_age": [
+        "price_age"
+      ],
+      "lexical": [
+        "lexical"
+      ],
+      "numbers_models": [
+        "numbers_models"
+      ],
+      "item_revisit": [
+        "item_revisit"
+      ],
+      "category_preferences": [
+        "category_preferences"
+      ],
+      "search_context": [
+        "search_context"
+      ],
+      "lexical_numbers": [
+        "lexical",
+        "numbers_models"
+      ],
+      "all_groups": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context"
+      ],
+      "without_user_history": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "search_context"
+      ],
+      "all_groups_tfidf": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context",
+        "tfidf"
+      ],
+      "all_groups_historical_rates": [
+        "pctr_context",
+        "price_age",
+        "lexical",
+        "numbers_models",
+        "item_revisit",
+        "category_preferences",
+        "search_context",
+        "historical_rates"
+      ]
+    },
+    "validation_days": [
+      2,
+      3,
+      4
+    ],
+    "gap_days": 1
+  },
+  "neural_cache": "12f4eeda3767aafe",
+  "variants": [
+    "e5",
+    "minilm"
+  ]
+}
