@@ -1,0 +1,13 @@
+numpy==2.4.0
+pandas==3.0.3
+pyarrow==25.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+xgboost==3.4.1
+lightgbm==4.7.0
+optuna==5.1.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+safetensors==0.8.0
+sentencepiece==0.2.3

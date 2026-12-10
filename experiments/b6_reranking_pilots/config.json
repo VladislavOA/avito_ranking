@@ -1,0 +1,40 @@
+{
+  "day": 3,
+  "seed": 42,
+  "selected_b5": {
+    "recipe": "all_groups_tfidf",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "reference": "experiments\\b5_feature_ablations\\b5_catboost_querysoftmax\\all_groups_tfidf_plus_minilm_e5",
+    "ndcg10": 0.2972411454273443
+  },
+  "tree_iterations": 500,
+  "yeti": "YetiRank:mode=NDCG;top=10;dcg_type=Base;dcg_denominator=LogPosition",
+  "text_models": {
+    "bge": [
+      "BAAI/bge-reranker-v2-m3",
+      "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    ],
+    "qwen": [
+      "Qwen/Qwen3-Reranker-0.6B",
+      "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+    ]
+  },
+  "text_inference": {
+    "minilm_tuned": [
+      128,
+      96
+    ],
+    "bge": [
+      96,
+      96
+    ],
+    "qwen": [
+      64,
+      144
+    ]
+  },
+  "text_blend_weight": 0.15
+}

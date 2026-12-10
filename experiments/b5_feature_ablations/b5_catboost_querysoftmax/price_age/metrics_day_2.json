@@ -1,0 +1,10 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "price_age",
+  "tabular_recipe": "price_age",
+  "encoders": [],
+  "day": 2,
+  "runtime_seconds": 13.9,
+  "active_searches": 5958,
+  "ndcg10": 0.27842175599680796
+}

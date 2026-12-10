@@ -1,0 +1,9 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "all_groups_tfidf_plus_e5_base",
+  "control_type": "tabular",
+  "day": 2,
+  "runtime_seconds": 125.3,
+  "active_searches": 5958,
+  "ndcg10": 0.3002714131271717
+}

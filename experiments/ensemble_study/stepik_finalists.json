@@ -1,0 +1,72 @@
+[
+  {
+    "ci95_high": 0.0037166906480458894,
+    "ci95_low": -0.0021757265989323224,
+    "contact_delta": 0.009936897302794274,
+    "day_3": 0.2987186801616489,
+    "delta": 0.0005926036147985223,
+    "depth": 3,
+    "family": "stack",
+    "id": "1a2741f170a9",
+    "inputs": [
+      "b5/ensemble_bge_add",
+      "b2/ensemble_bge_add",
+      "text/bge",
+      "b4/item_revisit_plus_e5",
+      "b5/trial_27",
+      "b3/item_revisit",
+      "b3/b3_candidate_1",
+      "b3/ensemble_bge_contact_1",
+      "b4/ensemble_bge",
+      "b0/pctr",
+      "text/minilm_tuned",
+      "text/e5"
+    ],
+    "kind": "catboost",
+    "ndcg10": 0.29959757659715314,
+    "selection": 0.2987186801616489,
+    "shared_top10": 0.9122394882620911,
+    "top10_sha256": "c40cc3a9e32f6065d03690e16d09f33e267f79a391427038c463f6ccbeb96c51"
+  },
+  {
+    "ci95_high": 0.0014812463441434883,
+    "ci95_low": -0.0024551963891561272,
+    "contact_delta": -0.0023163925480297904,
+    "day_2": 0.30815931952118625,
+    "day_3": 0.29908479365243157,
+    "delta": -0.0004639446474895825,
+    "family": "score",
+    "id": "d07ea3601629",
+    "method": "zscore",
+    "ndcg10": 0.298541028334865,
+    "selection": 0.3036296848029057,
+    "shared_top10": 0.9321915525150395,
+    "top10_sha256": "8cac67cc73b2d49341b9e2e480fa2c042ccc67e2bdca901dbfcf57244e4c0cb5",
+    "weights": {
+      "b5/ensemble_bge_add": 0.68,
+      "b5/trial_27": 0.15,
+      "text/bge": 0.17
+    }
+  },
+  {
+    "ci95_high": 0.0011347689060127706,
+    "ci95_low": -0.0025026520804833654,
+    "contact_delta": 0.0019999369298717247,
+    "day_2": 0.3077023772058147,
+    "day_3": 0.2994323664611354,
+    "delta": -0.0006588146757471364,
+    "family": "rank",
+    "id": "c997baa98888",
+    "method": "rrf10",
+    "ndcg10": 0.29834615830660743,
+    "selection": 0.30357432375911786,
+    "shared_top10": 0.94592149330963,
+    "top10_sha256": "cfa33821fdaa95a0493a6c8f56eb36e6fc94a8e256bc7c7a01306bced79979e9",
+    "weights": {
+      "b2/ensemble_bge_add": 0.36125,
+      "b5/ensemble_bge_add": 0.36125,
+      "b5/trial_27": 0.15,
+      "text/bge": 0.1275
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "attempt": 1,
+    "family": "stack",
+    "local_ndcg10": 0.29959757659715314,
+    "name": "ensemble-1-stack-1a2741f170a9",
+    "path": "submissions/ensemble-1-stack-1a2741f170a9/submission-top10.txt",
+    "sha256": "bc2967801ea86f6ea0b25933fe84a6196a23d1623cee5299747c830f5b6d8949"
+  },
+  {
+    "attempt": 2,
+    "family": "score",
+    "local_ndcg10": 0.298541028334865,
+    "name": "ensemble-2-score-d07ea3601629",
+    "path": "submissions/ensemble-2-score-d07ea3601629/submission-top10.txt",
+    "sha256": "1839f3c17a2ff28d6f138a6f7e8348b5a96c994353904c42909f3e93476c4560"
+  },
+  {
+    "attempt": 3,
+    "family": "rank",
+    "local_ndcg10": 0.29834615830660743,
+    "name": "ensemble-3-rank-c997baa98888",
+    "path": "submissions/ensemble-3-rank-c997baa98888/submission-top10.txt",
+    "sha256": "562b50314a35e77c49dd663cdb90f6547727b6029643587f34e860a1f9f511ce"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "repo": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "training": {},
+  "benchmark_pairs": 10000,
+  "benchmark_seconds": 123.84750590000476,
+  "distinct_pairs": 154014,
+  "score_seconds": 1871.6147748000003,
+  "missing_text_rows": 2,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "inference_dtype": "float16",
+  "batch_size": 64,
+  "max_length": 144,
+  "instruction": "Given a marketplace search query, retrieve listings whose titles match the buyer's intent."
+}

@@ -1,0 +1,13 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "add_bge",
+  "day": 3,
+  "encoders": [
+    "minilm",
+    "e5",
+    "bge"
+  ],
+  "runtime_seconds": 173.6,
+  "active_searches": 5938,
+  "ndcg10": 0.29773693548801244
+}

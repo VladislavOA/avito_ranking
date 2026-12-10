@@ -1,0 +1,12 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "all_groups_tfidf_plus_minilm",
+  "tabular_recipe": "all_groups_tfidf",
+  "encoders": [
+    "minilm"
+  ],
+  "day": 3,
+  "runtime_seconds": 179.1,
+  "active_searches": 5938,
+  "ndcg10": 0.2906618089053699
+}

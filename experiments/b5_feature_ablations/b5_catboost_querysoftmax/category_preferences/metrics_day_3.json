@@ -1,0 +1,10 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "category_preferences",
+  "tabular_recipe": "category_preferences",
+  "encoders": [],
+  "day": 3,
+  "runtime_seconds": 31.2,
+  "active_searches": 5938,
+  "ndcg10": 0.26732246741762844
+}

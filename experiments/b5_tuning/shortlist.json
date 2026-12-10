@@ -1,0 +1,18 @@
+[
+  {
+    "depth": 6,
+    "l2": 3,
+    "learning_rate": 0.05,
+    "trees": 500,
+    "ndcg10": 0.2934098915333019,
+    "id": "b5_candidate_1"
+  },
+  {
+    "depth": 7,
+    "l2": 10,
+    "learning_rate": 0.05,
+    "trees": 800,
+    "ndcg10": 0.2931447994900083,
+    "id": "b5_candidate_2"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "add_bge",
+  "day": 4,
+  "encoders": [
+    "minilm",
+    "bge"
+  ],
+  "runtime_seconds": 21.6,
+  "active_searches": 6397,
+  "ndcg10": 0.29718831694361336
+}

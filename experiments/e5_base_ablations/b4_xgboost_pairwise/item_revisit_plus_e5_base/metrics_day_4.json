@@ -1,0 +1,9 @@
+{
+  "model": "b4_xgboost_pairwise",
+  "recipe": "item_revisit_plus_e5_base",
+  "control_type": "tabular",
+  "day": 4,
+  "runtime_seconds": 31.7,
+  "active_searches": 6397,
+  "ndcg10": 0.27065708137336525
+}

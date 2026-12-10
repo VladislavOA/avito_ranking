@@ -1,0 +1,29 @@
+{
+  "params": {
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "thread_count": 6,
+    "verbose": 100,
+    "allow_writing_files": false,
+    "loss_function": "QuerySoftMax",
+    "task_type": "CPU",
+    "use_best_model": false,
+    "one_hot_max_size": 10,
+    "max_ctr_complexity": 1,
+    "border_count": 128
+  },
+  "features": {
+    "recipe": "all_groups_tfidf",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "reference": "experiments\\b5_feature_ablations\\b5_catboost_querysoftmax\\all_groups_tfidf_plus_minilm_e5",
+    "ndcg10": 0.2972411454273443
+  },
+  "train_rows": 436969,
+  "train_queries": 12999,
+  "seconds": 803.690783099999
+}

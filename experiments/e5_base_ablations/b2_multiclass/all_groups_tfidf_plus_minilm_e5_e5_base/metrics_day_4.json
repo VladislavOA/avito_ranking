@@ -1,0 +1,9 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "all_groups_tfidf_plus_minilm_e5_e5_base",
+  "control_type": "overall",
+  "day": 4,
+  "runtime_seconds": 31.4,
+  "active_searches": 6397,
+  "ndcg10": 0.29268734713027855
+}

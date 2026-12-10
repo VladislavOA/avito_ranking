@@ -1,0 +1,10 @@
+{
+  "model": "b3_two_binary",
+  "recipe": "all_groups_tfidf_plus_e5_base",
+  "control_type": "tabular",
+  "day": 4,
+  "runtime_seconds": 126.8,
+  "active_searches": 6397,
+  "ndcg10": 0.2905427191580427,
+  "ndcg10_action_only": 0.2903374017633559
+}

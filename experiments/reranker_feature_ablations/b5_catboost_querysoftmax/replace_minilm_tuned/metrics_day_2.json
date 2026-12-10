@@ -1,0 +1,12 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "replace_minilm_tuned",
+  "day": 2,
+  "encoders": [
+    "minilm_tuned",
+    "e5"
+  ],
+  "runtime_seconds": 77.9,
+  "active_searches": 5958,
+  "ndcg10": 0.29983051766659086
+}

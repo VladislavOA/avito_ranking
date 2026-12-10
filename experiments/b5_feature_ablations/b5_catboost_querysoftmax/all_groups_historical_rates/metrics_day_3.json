@@ -1,0 +1,10 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "all_groups_historical_rates",
+  "tabular_recipe": "all_groups_historical_rates",
+  "encoders": [],
+  "day": 3,
+  "runtime_seconds": 179.2,
+  "active_searches": 5938,
+  "ndcg10": 0.2822163633982178
+}

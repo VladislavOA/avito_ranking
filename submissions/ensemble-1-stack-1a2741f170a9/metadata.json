@@ -1,0 +1,225 @@
+{
+  "ensemble": {
+    "ci95_high": 0.0037166906480458894,
+    "ci95_low": -0.0021757265989323224,
+    "contact_delta": 0.009936897302794274,
+    "day_3": 0.2987186801616489,
+    "delta": 0.0005926036147985223,
+    "depth": 3,
+    "family": "stack",
+    "id": "1a2741f170a9",
+    "inputs": [
+      "b5/ensemble_bge_add",
+      "b2/ensemble_bge_add",
+      "text/bge",
+      "b4/item_revisit_plus_e5",
+      "b5/trial_27",
+      "b3/item_revisit",
+      "b3/b3_candidate_1",
+      "b3/ensemble_bge_contact_1",
+      "b4/ensemble_bge",
+      "b0/pctr",
+      "text/minilm_tuned",
+      "text/e5"
+    ],
+    "kind": "catboost",
+    "ndcg10": 0.29959757659715314,
+    "selection": 0.2987186801616489,
+    "shared_top10": 0.9122394882620911,
+    "top10_sha256": "c40cc3a9e32f6065d03690e16d09f33e267f79a391427038c463f6ccbeb96c51"
+  },
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "b0/pctr": {
+      "name": "b0/pctr",
+      "family": "b0",
+      "model": "pctr",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b2/ensemble_bge_add": {
+      "name": "b2/ensemble_bge_add",
+      "family": "b2",
+      "model": "b2_multiclass",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "bge"
+      ],
+      "directory": "experiments/reranker_feature_ablations/b2_multiclass/add_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b3/b3_candidate_1": {
+      "name": "b3/b3_candidate_1",
+      "family": "b3",
+      "model": "b3_two_binary",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "e5"
+      ],
+      "directory": "experiments/catboost_tuning/oof/b3_candidate_1/seed_42",
+      "filename": "day_{day}.parquet",
+      "contact_weight": 3,
+      "profile": {
+        "action": [
+          5,
+          10,
+          0.05,
+          800
+        ],
+        "contact": [
+          6,
+          10,
+          0.05,
+          300
+        ],
+        "day3_ndcg10": 0.2890160438982795,
+        "id": "b3_candidate_1",
+        "weight": 3
+      }
+    },
+    "b3/ensemble_bge_contact_1": {
+      "name": "b3/ensemble_bge_contact_1",
+      "family": "b3",
+      "model": "b3_two_binary",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "e5",
+        "bge"
+      ],
+      "directory": "experiments/ensemble_study/expansion/b3/ensemble_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 1,
+      "profile": null
+    },
+    "b3/item_revisit": {
+      "name": "b3/item_revisit",
+      "family": "b3",
+      "model": "b3_two_binary",
+      "recipe": "item_revisit",
+      "encoders": [],
+      "directory": "experiments/feature_ablations/b3_two_binary/item_revisit",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b4/ensemble_bge": {
+      "name": "b4/ensemble_bge",
+      "family": "b4",
+      "model": "b4_xgboost_pairwise",
+      "recipe": "item_revisit",
+      "encoders": [
+        "bge"
+      ],
+      "directory": "experiments/ensemble_study/expansion/b4/ensemble_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b4/item_revisit_plus_e5": {
+      "name": "b4/item_revisit_plus_e5",
+      "family": "b4",
+      "model": "b4_xgboost_pairwise",
+      "recipe": "item_revisit",
+      "encoders": [
+        "e5"
+      ],
+      "directory": "experiments/neural_feature_ablations/b4_xgboost_pairwise/item_revisit_plus_e5",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b5/ensemble_bge_add": {
+      "name": "b5/ensemble_bge_add",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5",
+        "bge"
+      ],
+      "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/add_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b5/trial_27": {
+      "name": "b5/trial_27",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5"
+      ],
+      "directory": "experiments/b5_extended_tuning/oof/trial_27/seed_42",
+      "filename": "day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": {
+        "active_train_only": true,
+        "beta": 0.7593314333290393,
+        "border_count": 128,
+        "candidate": "trial_27",
+        "day_2": 0.30368538255798483,
+        "day_3": 0.2941275428086752,
+        "delta": 0.0012056298014949118,
+        "depth": 5,
+        "l2_leaf_reg": 6.384085726498905,
+        "learning_rate": 0.05616994573301324,
+        "ndcg10": 0.29891449718211055,
+        "one_hot_max_size": 10,
+        "sampling": "bayesian_default",
+        "trees": 400
+      }
+    },
+    "text/bge": {
+      "name": "text/bge",
+      "family": "text",
+      "model": "bge",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "text/e5": {
+      "name": "text/e5",
+      "family": "text",
+      "model": "e5",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "text/minilm_tuned": {
+      "name": "text/minilm_tuned",
+      "family": "text",
+      "model": "minilm_tuned",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    }
+  },
+  "rows": 979632,
+  "searches": 29368,
+  "packed_sha256": "bc2967801ea86f6ea0b25933fe84a6196a23d1623cee5299747c830f5b6d8949"
+}

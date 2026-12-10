@@ -1,0 +1,1324 @@
+{
+  "b0/pctr": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "b0",
+    "filename": "oof_day_{day}.parquet",
+    "model": "pctr",
+    "name": "b0/pctr",
+    "profile": null,
+    "recipe": ""
+  },
+  "b2/all_groups": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/all_groups",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups",
+    "profile": null,
+    "recipe": "all_groups"
+  },
+  "b2/all_groups_historical_rates": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/all_groups_historical_rates",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_historical_rates",
+    "profile": null,
+    "recipe": "all_groups_historical_rates"
+  },
+  "b2/all_groups_tfidf": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/all_groups_tfidf",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/all_groups_tfidf_plus_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b2_multiclass/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf_plus_e5",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/all_groups_tfidf_plus_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b2_multiclass/all_groups_tfidf_plus_e5_base",
+    "encoders": [
+      "e5_base"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf_plus_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/all_groups_tfidf_plus_minilm": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b2_multiclass/all_groups_tfidf_plus_minilm",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf_plus_minilm",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/all_groups_tfidf_plus_minilm_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/b2_combined_encoders/b2_multiclass/all_groups_tfidf_plus_minilm_e5",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf_plus_minilm_e5",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/all_groups_tfidf_plus_minilm_e5_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b2_multiclass/all_groups_tfidf_plus_minilm_e5_e5_base",
+    "encoders": [
+      "minilm",
+      "e5",
+      "e5_base"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/all_groups_tfidf_plus_minilm_e5_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/b2_candidate_1": {
+    "contact_weight": 2,
+    "directory": "experiments/catboost_tuning/oof/b2_candidate_1/seed_42",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b2",
+    "filename": "day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/b2_candidate_1",
+    "profile": {
+      "day3_ndcg10": 0.2913510169897843,
+      "id": "b2_candidate_1",
+      "multiclass": [
+        7,
+        10,
+        0.05,
+        800
+      ]
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/b2_candidate_2": {
+    "contact_weight": 2,
+    "directory": "experiments/catboost_tuning/oof/b2_candidate_2/seed_42",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b2",
+    "filename": "day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/b2_candidate_2",
+    "profile": {
+      "day3_ndcg10": 0.29099181550808956,
+      "id": "b2_candidate_2",
+      "multiclass": [
+        7,
+        3,
+        0.05,
+        500
+      ]
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/category_preferences": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/category_preferences",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/category_preferences",
+    "profile": null,
+    "recipe": "category_preferences"
+  },
+  "b2/ensemble_bge_add": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b2_multiclass/add_bge",
+    "encoders": [
+      "minilm",
+      "bge"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/ensemble_bge_add",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/ensemble_bge_replace": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b2_multiclass/replace_minilm_bge",
+    "encoders": [
+      "bge"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/ensemble_bge_replace",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/ensemble_bge_seed2026": {
+    "contact_weight": 2,
+    "directory": "experiments/ensemble_study/expansion/b2/ensemble_bge_seed2026",
+    "encoders": [
+      "minilm",
+      "bge"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/ensemble_bge_seed2026",
+    "profile": {
+      "random_seed": 2026
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/ensemble_tuned_replace": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b2_multiclass/replace_minilm_tuned",
+    "encoders": [
+      "minilm_tuned"
+    ],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/ensemble_tuned_replace",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b2/item_revisit": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/item_revisit",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/item_revisit",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b2/lexical": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/lexical",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/lexical",
+    "profile": null,
+    "recipe": "lexical"
+  },
+  "b2/lexical_numbers": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/lexical_numbers",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/lexical_numbers",
+    "profile": null,
+    "recipe": "lexical_numbers"
+  },
+  "b2/numbers_models": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/numbers_models",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/numbers_models",
+    "profile": null,
+    "recipe": "numbers_models"
+  },
+  "b2/pctr": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/pctr",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/pctr",
+    "profile": null,
+    "recipe": "pctr"
+  },
+  "b2/pctr_context": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/pctr_context",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/pctr_context",
+    "profile": null,
+    "recipe": "pctr_context"
+  },
+  "b2/price_age": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/price_age",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/price_age",
+    "profile": null,
+    "recipe": "price_age"
+  },
+  "b2/search_context": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/search_context",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/search_context",
+    "profile": null,
+    "recipe": "search_context"
+  },
+  "b2/without_user_history": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b2_multiclass/without_user_history",
+    "encoders": [],
+    "family": "b2",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b2_multiclass",
+    "name": "b2/without_user_history",
+    "profile": null,
+    "recipe": "without_user_history"
+  },
+  "b3/all_groups": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/all_groups",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups",
+    "profile": null,
+    "recipe": "all_groups"
+  },
+  "b3/all_groups_historical_rates": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/all_groups_historical_rates",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_historical_rates",
+    "profile": null,
+    "recipe": "all_groups_historical_rates"
+  },
+  "b3/all_groups_tfidf": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/all_groups_tfidf",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b3_two_binary/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b3_two_binary/all_groups_tfidf_plus_e5_base",
+    "encoders": [
+      "e5_base"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5_contact_1": {
+    "contact_weight": 1,
+    "directory": "experiments/neural_feature_ablations/b3_two_binary/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5_contact_1",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5_contact_3": {
+    "contact_weight": 3,
+    "directory": "experiments/neural_feature_ablations/b3_two_binary/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5_contact_3",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5_contact_4": {
+    "contact_weight": 4,
+    "directory": "experiments/neural_feature_ablations/b3_two_binary/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5_contact_4",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_e5_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b3_two_binary/all_groups_tfidf_plus_e5_e5_base",
+    "encoders": [
+      "e5",
+      "e5_base"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_e5_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/all_groups_tfidf_plus_minilm": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b3_two_binary/all_groups_tfidf_plus_minilm",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/all_groups_tfidf_plus_minilm",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/b3_candidate_1": {
+    "contact_weight": 3,
+    "directory": "experiments/catboost_tuning/oof/b3_candidate_1/seed_42",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/b3_candidate_1",
+    "profile": {
+      "action": [
+        5,
+        10,
+        0.05,
+        800
+      ],
+      "contact": [
+        6,
+        10,
+        0.05,
+        300
+      ],
+      "day3_ndcg10": 0.2890160438982795,
+      "id": "b3_candidate_1",
+      "weight": 3
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/b3_candidate_2": {
+    "contact_weight": 3,
+    "directory": "experiments/catboost_tuning/oof/b3_candidate_2/seed_42",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b3",
+    "filename": "day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/b3_candidate_2",
+    "profile": {
+      "action": [
+        7,
+        3,
+        0.05,
+        800
+      ],
+      "contact": [
+        6,
+        10,
+        0.05,
+        300
+      ],
+      "day3_ndcg10": 0.2890078076150836,
+      "id": "b3_candidate_2",
+      "weight": 3
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/category_preferences": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/category_preferences",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/category_preferences",
+    "profile": null,
+    "recipe": "category_preferences"
+  },
+  "b3/ensemble_bge": {
+    "contact_weight": 2,
+    "directory": "experiments/ensemble_study/expansion/b3/ensemble_bge",
+    "encoders": [
+      "e5",
+      "bge"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/ensemble_bge",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/ensemble_bge_contact_1": {
+    "contact_weight": 1,
+    "directory": "experiments/ensemble_study/expansion/b3/ensemble_bge",
+    "encoders": [
+      "e5",
+      "bge"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/ensemble_bge_contact_1",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/ensemble_bge_contact_3": {
+    "contact_weight": 3,
+    "directory": "experiments/ensemble_study/expansion/b3/ensemble_bge",
+    "encoders": [
+      "e5",
+      "bge"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/ensemble_bge_contact_3",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/ensemble_bge_contact_4": {
+    "contact_weight": 4,
+    "directory": "experiments/ensemble_study/expansion/b3/ensemble_bge",
+    "encoders": [
+      "e5",
+      "bge"
+    ],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/ensemble_bge_contact_4",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b3/item_revisit": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/item_revisit",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/item_revisit",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b3/lexical": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/lexical",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/lexical",
+    "profile": null,
+    "recipe": "lexical"
+  },
+  "b3/lexical_numbers": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/lexical_numbers",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/lexical_numbers",
+    "profile": null,
+    "recipe": "lexical_numbers"
+  },
+  "b3/numbers_models": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/numbers_models",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/numbers_models",
+    "profile": null,
+    "recipe": "numbers_models"
+  },
+  "b3/pctr": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/pctr",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/pctr",
+    "profile": null,
+    "recipe": "pctr"
+  },
+  "b3/pctr_context": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/pctr_context",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/pctr_context",
+    "profile": null,
+    "recipe": "pctr_context"
+  },
+  "b3/price_age": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/price_age",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/price_age",
+    "profile": null,
+    "recipe": "price_age"
+  },
+  "b3/search_context": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/search_context",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/search_context",
+    "profile": null,
+    "recipe": "search_context"
+  },
+  "b3/without_user_history": {
+    "contact_weight": 2,
+    "directory": "experiments/feature_ablations/b3_two_binary/without_user_history",
+    "encoders": [],
+    "family": "b3",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b3_two_binary",
+    "name": "b3/without_user_history",
+    "profile": null,
+    "recipe": "without_user_history"
+  },
+  "b4/all_groups": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/all_groups",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/all_groups",
+    "profile": null,
+    "recipe": "all_groups"
+  },
+  "b4/all_groups_historical_rates": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/all_groups_historical_rates",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/all_groups_historical_rates",
+    "profile": null,
+    "recipe": "all_groups_historical_rates"
+  },
+  "b4/all_groups_tfidf": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/all_groups_tfidf",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/all_groups_tfidf",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b4/category_preferences": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/category_preferences",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/category_preferences",
+    "profile": null,
+    "recipe": "category_preferences"
+  },
+  "b4/ensemble_bge": {
+    "contact_weight": 2,
+    "directory": "experiments/ensemble_study/expansion/b4/ensemble_bge",
+    "encoders": [
+      "bge"
+    ],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/ensemble_bge",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/item_revisit": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/item_revisit",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/item_revisit",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/item_revisit_plus_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b4_xgboost_pairwise/item_revisit_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/item_revisit_plus_e5",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/item_revisit_plus_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b4_xgboost_pairwise/item_revisit_plus_e5_base",
+    "encoders": [
+      "e5_base"
+    ],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/item_revisit_plus_e5_base",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/item_revisit_plus_e5_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b4_xgboost_pairwise/item_revisit_plus_e5_e5_base",
+    "encoders": [
+      "e5",
+      "e5_base"
+    ],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/item_revisit_plus_e5_e5_base",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/item_revisit_plus_minilm": {
+    "contact_weight": 2,
+    "directory": "experiments/neural_feature_ablations/b4_xgboost_pairwise/item_revisit_plus_minilm",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/item_revisit_plus_minilm",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b4/lexical": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/lexical",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/lexical",
+    "profile": null,
+    "recipe": "lexical"
+  },
+  "b4/lexical_numbers": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/lexical_numbers",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/lexical_numbers",
+    "profile": null,
+    "recipe": "lexical_numbers"
+  },
+  "b4/numbers_models": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/numbers_models",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/numbers_models",
+    "profile": null,
+    "recipe": "numbers_models"
+  },
+  "b4/pctr": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/pctr",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/pctr",
+    "profile": null,
+    "recipe": "pctr"
+  },
+  "b4/pctr_context": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/pctr_context",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/pctr_context",
+    "profile": null,
+    "recipe": "pctr_context"
+  },
+  "b4/price_age": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/price_age",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/price_age",
+    "profile": null,
+    "recipe": "price_age"
+  },
+  "b4/search_context": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/search_context",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/search_context",
+    "profile": null,
+    "recipe": "search_context"
+  },
+  "b4/without_user_history": {
+    "contact_weight": 2,
+    "directory": "experiments/b4_feature_ablations/b4_xgboost_pairwise/without_user_history",
+    "encoders": [],
+    "family": "b4",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b4_xgboost_pairwise",
+    "name": "b4/without_user_history",
+    "profile": null,
+    "recipe": "without_user_history"
+  },
+  "b5/all_groups": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups",
+    "profile": null,
+    "recipe": "all_groups"
+  },
+  "b5/all_groups_historical_rates": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups_historical_rates",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_historical_rates",
+    "profile": null,
+    "recipe": "all_groups_historical_rates"
+  },
+  "b5/all_groups_tfidf": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups_tfidf",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/all_groups_tfidf_plus_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups_tfidf_plus_e5",
+    "encoders": [
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf_plus_e5",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/all_groups_tfidf_plus_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b5_catboost_querysoftmax/all_groups_tfidf_plus_e5_base",
+    "encoders": [
+      "e5_base"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf_plus_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/all_groups_tfidf_plus_minilm": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups_tfidf_plus_minilm",
+    "encoders": [
+      "minilm"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf_plus_minilm",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/all_groups_tfidf_plus_minilm_e5": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/all_groups_tfidf_plus_minilm_e5",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf_plus_minilm_e5",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/all_groups_tfidf_plus_minilm_e5_e5_base": {
+    "contact_weight": 2,
+    "directory": "experiments/e5_base_ablations/b5_catboost_querysoftmax/all_groups_tfidf_plus_minilm_e5_e5_base",
+    "encoders": [
+      "minilm",
+      "e5",
+      "e5_base"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/all_groups_tfidf_plus_minilm_e5_e5_base",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/category_preferences": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/category_preferences",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/category_preferences",
+    "profile": null,
+    "recipe": "category_preferences"
+  },
+  "b5/ensemble_bge_add": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/add_bge",
+    "encoders": [
+      "minilm",
+      "e5",
+      "bge"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/ensemble_bge_add",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/ensemble_bge_replace": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/replace_minilm_bge",
+    "encoders": [
+      "bge",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/ensemble_bge_replace",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/ensemble_bge_seed2026": {
+    "contact_weight": 2,
+    "directory": "experiments/ensemble_study/expansion/b5/ensemble_bge_seed2026",
+    "encoders": [
+      "minilm",
+      "e5",
+      "bge"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/ensemble_bge_seed2026",
+    "profile": {
+      "random_seed": 2026
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/ensemble_tuned_replace": {
+    "contact_weight": 2,
+    "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/replace_minilm_tuned",
+    "encoders": [
+      "minilm_tuned",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/ensemble_tuned_replace",
+    "profile": null,
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/item_revisit": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/item_revisit",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/item_revisit",
+    "profile": null,
+    "recipe": "item_revisit"
+  },
+  "b5/lexical": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/lexical",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/lexical",
+    "profile": null,
+    "recipe": "lexical"
+  },
+  "b5/lexical_numbers": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/lexical_numbers",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/lexical_numbers",
+    "profile": null,
+    "recipe": "lexical_numbers"
+  },
+  "b5/numbers_models": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/numbers_models",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/numbers_models",
+    "profile": null,
+    "recipe": "numbers_models"
+  },
+  "b5/pctr": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/pctr",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/pctr",
+    "profile": null,
+    "recipe": "pctr"
+  },
+  "b5/pctr_context": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/pctr_context",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/pctr_context",
+    "profile": null,
+    "recipe": "pctr_context"
+  },
+  "b5/price_age": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/price_age",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/price_age",
+    "profile": null,
+    "recipe": "price_age"
+  },
+  "b5/search_context": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/search_context",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/search_context",
+    "profile": null,
+    "recipe": "search_context"
+  },
+  "b5/trial_01": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_extended_tuning/oof/trial_01/seed_42",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/trial_01",
+    "profile": {
+      "active_train_only": true,
+      "beta": 0.65,
+      "border_count": 128,
+      "candidate": "trial_01",
+      "day_2": 0.3048689296868787,
+      "day_3": 0.29293045001897455,
+      "delta": 0.0012008581815139974,
+      "depth": 6,
+      "l2_leaf_reg": 3.0,
+      "learning_rate": 0.05,
+      "ndcg10": 0.29890972556212964,
+      "one_hot_max_size": 10,
+      "sampling": "bayesian_default",
+      "trees": 300
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/trial_16": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_extended_tuning/oof/trial_16/seed_42",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/trial_16",
+    "profile": {
+      "active_train_only": true,
+      "beta": 1.2249380490351605,
+      "border_count": 128,
+      "candidate": "trial_16",
+      "day_2": 0.3044467702132671,
+      "day_3": 0.2936238390835648,
+      "delta": 0.0013355352260464581,
+      "depth": 6,
+      "l2_leaf_reg": 4.877544037035018,
+      "learning_rate": 0.035041597311201045,
+      "ndcg10": 0.2990444026066621,
+      "one_hot_max_size": 64,
+      "sampling": "bernoulli_80",
+      "trees": 500
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/trial_27": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_extended_tuning/oof/trial_27/seed_42",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/trial_27",
+    "profile": {
+      "active_train_only": true,
+      "beta": 0.7593314333290393,
+      "border_count": 128,
+      "candidate": "trial_27",
+      "day_2": 0.30368538255798483,
+      "day_3": 0.2941275428086752,
+      "delta": 0.0012056298014949118,
+      "depth": 5,
+      "l2_leaf_reg": 6.384085726498905,
+      "learning_rate": 0.05616994573301324,
+      "ndcg10": 0.29891449718211055,
+      "one_hot_max_size": 10,
+      "sampling": "bayesian_default",
+      "trees": 400
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/trial_31": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_extended_tuning/oof/trial_31/seed_42",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "family": "b5",
+    "filename": "day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/trial_31",
+    "profile": {
+      "active_train_only": true,
+      "beta": 0.7431896072662365,
+      "border_count": 128,
+      "candidate": "trial_31",
+      "day_2": 0.3019682647045805,
+      "day_3": 0.2955354567560643,
+      "delta": 0.001048400888331913,
+      "depth": 6,
+      "l2_leaf_reg": 7.473899917979411,
+      "learning_rate": 0.051234060834341615,
+      "ndcg10": 0.29875726826894755,
+      "one_hot_max_size": 10,
+      "sampling": "bayesian_default",
+      "trees": 500
+    },
+    "recipe": "all_groups_tfidf"
+  },
+  "b5/without_user_history": {
+    "contact_weight": 2,
+    "directory": "experiments/b5_feature_ablations/b5_catboost_querysoftmax/without_user_history",
+    "encoders": [],
+    "family": "b5",
+    "filename": "oof_day_{day}.parquet",
+    "model": "b5_catboost_querysoftmax",
+    "name": "b5/without_user_history",
+    "profile": null,
+    "recipe": "without_user_history"
+  },
+  "text/bge": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "text",
+    "filename": "oof_day_{day}.parquet",
+    "model": "bge",
+    "name": "text/bge",
+    "profile": null,
+    "recipe": ""
+  },
+  "text/e5": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "text",
+    "filename": "oof_day_{day}.parquet",
+    "model": "e5",
+    "name": "text/e5",
+    "profile": null,
+    "recipe": ""
+  },
+  "text/e5_base": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "text",
+    "filename": "oof_day_{day}.parquet",
+    "model": "e5_base",
+    "name": "text/e5_base",
+    "profile": null,
+    "recipe": ""
+  },
+  "text/minilm": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "text",
+    "filename": "oof_day_{day}.parquet",
+    "model": "minilm",
+    "name": "text/minilm",
+    "profile": null,
+    "recipe": ""
+  },
+  "text/minilm_tuned": {
+    "contact_weight": 2,
+    "directory": "",
+    "encoders": [],
+    "family": "text",
+    "filename": "oof_day_{day}.parquet",
+    "model": "minilm_tuned",
+    "name": "text/minilm_tuned",
+    "profile": null,
+    "recipe": ""
+  }
+}

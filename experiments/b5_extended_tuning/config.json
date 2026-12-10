@@ -1,0 +1,151 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "features": {
+    "recipe": "all_groups_tfidf",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "reference": "experiments\\b5_feature_ablations\\b5_catboost_querysoftmax\\all_groups_tfidf_plus_minilm_e5",
+    "ndcg10": 0.2972411454273443
+  },
+  "cache": "b031c6be4036af0a",
+  "base_params": {
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "thread_count": 6,
+    "verbose": false,
+    "allow_writing_files": false,
+    "loss_function": "QuerySoftMax",
+    "task_type": "GPU",
+    "use_best_model": false
+  },
+  "baseline_profile": {
+    "depth": 6,
+    "l2_leaf_reg": 3.0,
+    "learning_rate": 0.05,
+    "beta": 1.0,
+    "border_count": 128,
+    "one_hot_max_size": 10,
+    "sampling": "bayesian_default",
+    "active_train_only": false
+  },
+  "sampling": {
+    "bayesian_default": {
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 1.0
+    },
+    "bayesian_low": {
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 0.3
+    },
+    "bayesian_high": {
+      "bootstrap_type": "Bayesian",
+      "bagging_temperature": 2.0
+    },
+    "bernoulli_80": {
+      "bootstrap_type": "Bernoulli",
+      "subsample": 0.8
+    },
+    "bernoulli_65": {
+      "bootstrap_type": "Bernoulli",
+      "subsample": 0.65
+    }
+  },
+  "anchors": [
+    {
+      "active_train_only": true
+    },
+    {
+      "active_train_only": true,
+      "beta": 0.65
+    },
+    {
+      "active_train_only": true,
+      "beta": 1.6
+    },
+    {
+      "beta": 0.65
+    },
+    {
+      "beta": 1.6
+    },
+    {
+      "one_hot_max_size": 64
+    },
+    {
+      "active_train_only": true,
+      "one_hot_max_size": 64,
+      "sampling": "bernoulli_80"
+    },
+    {
+      "active_train_only": true,
+      "sampling": "bayesian_low"
+    },
+    {
+      "sampling": "bernoulli_80"
+    },
+    {
+      "border_count": 254
+    },
+    {
+      "depth": 5,
+      "learning_rate": 0.08,
+      "l2_leaf_reg": 6.0,
+      "border_count": 64
+    },
+    {
+      "depth": 7,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 12.0,
+      "active_train_only": true
+    },
+    {
+      "depth": 4,
+      "learning_rate": 0.11,
+      "l2_leaf_reg": 2.0,
+      "active_train_only": true
+    },
+    {
+      "depth": 8,
+      "learning_rate": 0.06,
+      "l2_leaf_reg": 18.0,
+      "active_train_only": true
+    },
+    {
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 10.0,
+      "active_train_only": true
+    },
+    {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 8.0
+    }
+  ],
+  "trials": 32,
+  "screen_day": 3,
+  "selection_days": [
+    2,
+    3
+  ],
+  "confirm_day": 4,
+  "screen_trees": [
+    200,
+    300,
+    400
+  ],
+  "long_trees": [
+    300,
+    400,
+    500,
+    650,
+    800,
+    1000
+  ],
+  "seeds": [
+    42,
+    2026
+  ]
+}

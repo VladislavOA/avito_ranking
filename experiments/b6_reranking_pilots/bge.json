@@ -1,0 +1,15 @@
+{
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "training": {},
+  "benchmark_pairs": 10000,
+  "benchmark_seconds": 13.783996099999058,
+  "distinct_pairs": 154014,
+  "score_seconds": 233.61334460000216,
+  "missing_text_rows": 2,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "inference_dtype": "float16",
+  "batch_size": 96,
+  "max_length": 96,
+  "instruction": null
+}

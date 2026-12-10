@@ -1,0 +1,11 @@
+{
+  "model": "b2_multiclass",
+  "recipe": "replace_minilm_tuned",
+  "day": 3,
+  "encoders": [
+    "minilm_tuned"
+  ],
+  "runtime_seconds": 15.8,
+  "active_searches": 5938,
+  "ndcg10": 0.28949067330861517
+}

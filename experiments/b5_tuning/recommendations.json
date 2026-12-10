@@ -1,0 +1,12 @@
+{
+  "selection": "baseline",
+  "features": {
+    "recipe": "all_groups_tfidf",
+    "encoders": [
+      "minilm",
+      "e5"
+    ],
+    "reference": "experiments\\b5_feature_ablations\\b5_catboost_querysoftmax\\all_groups_tfidf_plus_minilm_e5",
+    "ndcg10": 0.2972411454273443
+  }
+}

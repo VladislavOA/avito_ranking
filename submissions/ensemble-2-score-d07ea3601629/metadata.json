@@ -1,0 +1,89 @@
+{
+  "ensemble": {
+    "ci95_high": 0.0014812463441434883,
+    "ci95_low": -0.0024551963891561272,
+    "contact_delta": -0.0023163925480297904,
+    "day_2": 0.30815931952118625,
+    "day_3": 0.29908479365243157,
+    "delta": -0.0004639446474895825,
+    "family": "score",
+    "id": "d07ea3601629",
+    "method": "zscore",
+    "ndcg10": 0.298541028334865,
+    "selection": 0.3036296848029057,
+    "shared_top10": 0.9321915525150395,
+    "top10_sha256": "8cac67cc73b2d49341b9e2e480fa2c042ccc67e2bdca901dbfcf57244e4c0cb5",
+    "weights": {
+      "b5/ensemble_bge_add": 0.68,
+      "b5/trial_27": 0.15,
+      "text/bge": 0.17
+    }
+  },
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "b5/ensemble_bge_add": {
+      "name": "b5/ensemble_bge_add",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5",
+        "bge"
+      ],
+      "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/add_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b5/trial_27": {
+      "name": "b5/trial_27",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5"
+      ],
+      "directory": "experiments/b5_extended_tuning/oof/trial_27/seed_42",
+      "filename": "day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": {
+        "active_train_only": true,
+        "beta": 0.7593314333290393,
+        "border_count": 128,
+        "candidate": "trial_27",
+        "day_2": 0.30368538255798483,
+        "day_3": 0.2941275428086752,
+        "delta": 0.0012056298014949118,
+        "depth": 5,
+        "l2_leaf_reg": 6.384085726498905,
+        "learning_rate": 0.05616994573301324,
+        "ndcg10": 0.29891449718211055,
+        "one_hot_max_size": 10,
+        "sampling": "bayesian_default",
+        "trees": 400
+      }
+    },
+    "text/bge": {
+      "name": "text/bge",
+      "family": "text",
+      "model": "bge",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    }
+  },
+  "rows": 979632,
+  "searches": 29368,
+  "packed_sha256": "1839f3c17a2ff28d6f138a6f7e8348b5a96c994353904c42909f3e93476c4560"
+}

@@ -1,0 +1,11 @@
+{
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "rows": 3241272,
+  "pairs": 2169016,
+  "reused_pairs": 154014,
+  "batch_size": 256,
+  "max_length": 96,
+  "dtype": "float16",
+  "seconds": 2775.6
+}

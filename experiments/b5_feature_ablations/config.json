@@ -1,0 +1,100 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "params": {
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "thread_count": 6,
+    "verbose": false,
+    "allow_writing_files": false,
+    "loss_function": "QuerySoftMax",
+    "task_type": "GPU",
+    "use_best_model": false
+  },
+  "catboost_version": "1.2.10",
+  "days": [
+    2,
+    3,
+    4
+  ],
+  "gap_days": 1,
+  "cache": "b031c6be4036af0a",
+  "neural_cache": "12f4eeda3767aafe",
+  "recipes": {
+    "pctr": [],
+    "pctr_context": [
+      "pctr_context"
+    ],
+    "price_age": [
+      "price_age"
+    ],
+    "lexical": [
+      "lexical"
+    ],
+    "numbers_models": [
+      "numbers_models"
+    ],
+    "item_revisit": [
+      "item_revisit"
+    ],
+    "category_preferences": [
+      "category_preferences"
+    ],
+    "search_context": [
+      "search_context"
+    ],
+    "lexical_numbers": [
+      "lexical",
+      "numbers_models"
+    ],
+    "all_groups": [
+      "pctr_context",
+      "price_age",
+      "lexical",
+      "numbers_models",
+      "item_revisit",
+      "category_preferences",
+      "search_context"
+    ],
+    "without_user_history": [
+      "pctr_context",
+      "price_age",
+      "lexical",
+      "numbers_models",
+      "search_context"
+    ],
+    "all_groups_tfidf": [
+      "pctr_context",
+      "price_age",
+      "lexical",
+      "numbers_models",
+      "item_revisit",
+      "category_preferences",
+      "search_context",
+      "tfidf"
+    ],
+    "all_groups_historical_rates": [
+      "pctr_context",
+      "price_age",
+      "lexical",
+      "numbers_models",
+      "item_revisit",
+      "category_preferences",
+      "search_context",
+      "historical_rates"
+    ]
+  },
+  "encoder_variants": [
+    [
+      "e5"
+    ],
+    [
+      "minilm"
+    ],
+    [
+      "minilm",
+      "e5"
+    ]
+  ]
+}

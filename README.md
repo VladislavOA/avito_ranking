@@ -1,117 +1,46 @@
-# Ранжирование объявлений в поиске
+# Ранжирование объявлений в поиске Авито
+
+Решение ранжирует объявления внутри каждого `search_id`. Метка равна 0 при отсутствии действий, 1 при открытии карточки и 3 при контакте с продавцом. Лучший результат на Stepik — **0,30142841 NDCG@10** на 10 466 выдачах.
 
 ## Структура проекта
 
-- `data/raw/` — исходные CSV и шаблон ответа.
-- `data/processed/` — train и test после обработки из EDA. Числовые значения вне допустимого диапазона заменяются пропусками с сохранением исходного столбца в `*_raw`. Флаги `query_available` и `title_available` показывают, остался ли непустой текст после удаления маркера `[скрыто]`. Исходные запросы и заголовки сохраняются.
-- `notebooks/` — исследовательский анализ данных.
-- `scripts/` — подготовка данных, валидация и упаковка. Скрипты экспериментов находятся в `scripts/experiments/`.
-- `experiments/` — локальные метрики, OOF-прогнозы и кэш признаков.
-- `submissions/` — прогнозы и упакованные ответы.
-
-Команды из корня проекта в активном виртуальном окружении:
-
-```bash
-python scripts/prepare_parquet.py
-python scripts/validation.py
-```
-
+| Папка | Содержимое |
+|---|---|
+| `data/raw/`, `data/processed/` | Исходные CSV и подготовленные Parquet |
+| `notebooks/` | Исследовательский анализ данных |
+| `scripts/`, `scripts/experiments/` | Подготовка данных, обучение, валидация и упаковка |
+| `experiments/` | Конфигурации, метрики и локальный кэш прогнозов |
+| `submissions/` | Файлы для отправки и их метаданные |
 
 ## Эксперименты
 
-Скрипты лежат в `scripts/experiments/`. Запускайте их как модули из корня проекта.
+| Обозначение | Базовый подход |
+|---|---|
+| B0 | Исходный `pctr` |
+| B1 | LightGBM с `LambdaRank` |
+| B2 | CatBoost с классификацией по трём классам `0/1/3` |
+| B3 | Два бинарных CatBoost для вероятности любого действия и вероятности контакта |
+| B4 | XGBoost с попарным ранжированием |
+| B5 | CatBoostRanker с `QuerySoftMax` |
 
-```powershell
-.\.venv\Scripts\python.exe -m scripts.experiments.run_pctr_baselines
-.\.venv\Scripts\python.exe -m scripts.experiments.run_text_ablations
-.\.venv\Scripts\python.exe -m scripts.experiments.run_feature_ablations prepare
-.\.venv\Scripts\python.exe -m scripts.experiments.run_feature_ablations b1_lambdarank
-.\.venv\Scripts\python.exe -m scripts.experiments.run_feature_ablations b2_multiclass
-.\.venv\Scripts\python.exe -m scripts.experiments.run_feature_ablations b3_two_binary
-.\.venv\Scripts\python.exe -m scripts.experiments.report_feature_ablations
-```
+Проверили группы табличных признаков, TF-IDF, E5, MiniLM и BGE. Лучший одиночный вариант, B5 с MiniLM, E5-small и BGE, набрал **0,30062** по временным фолдам 2–4. В финале сравнили смеси рангов, смеси скоров, условные веса и стекинг. [Результаты финального сравнения](experiments/ensemble_study/confirmation.json) · [Оценки Stepik](experiments/ensemble_study/stepik_result.json)
 
-Базовые исследования сохраняются в `experiments/pctr_baselines/` и `experiments/text_ablations/`.
-Абляции сохраняются по схеме `experiments/feature_ablations/<модель>/<набор признаков>/`.
-Например, прогнозы B1 со словами запроса на третьем дне лежат в
-`b1_lambdarank/lexical/oof_day_3.parquet`, рядом с `metrics_day_3.json`.
-Готовые фолды пропускаются при повторном запуске с той же конфигурацией.
-Сводки `metrics_by_day.csv` и `metrics_summary.csv` лежат в корне исследования.
+## Финальная модель
 
-### Попарный XGBoost и нейросетевые признаки
+Стекинг объединяет 12 сигналов — `pctr`, прогнозы моделей B2–B5 и отдельные скоры BGE, E5-small и дообученного MiniLM. Метамодель — CatBoostRanker с `QuerySoftMax`, глубиной 3 и 160 деревьями. Она обучается на прогнозах вне обучающих фолдов (OOF) за дни 2–4. На вход подаются ранги и стандартизованные скоры внутри выдачи, разброс рангов, признаки короткого запроса и наличия истории пользователя. Для прогноза на тесте базовые модели переобучаются на всём train. [Конфигурация победителя](submissions/ensemble-1-stack-1a2741f170a9/metadata.json)
 
-```powershell
-.\.venv\Scripts\python.exe -m scripts.experiments.run_b4_feature_ablations
-.\.venv\Scripts\python.exe -m scripts.experiments.prepare_neural_features e5
-.\.venv\Scripts\python.exe -m scripts.experiments.prepare_neural_features minilm
-.\.venv\Scripts\python.exe -m scripts.experiments.run_neural_feature_ablations b1_lambdarank
-.\.venv\Scripts\python.exe -m scripts.experiments.run_neural_feature_ablations b2_multiclass
-.\.venv\Scripts\python.exe -m scripts.experiments.run_neural_feature_ablations b3_two_binary
-.\.venv\Scripts\python.exe -m scripts.experiments.run_neural_feature_ablations b4_xgboost_pairwise
-.\.venv\Scripts\python.exe -m scripts.experiments.run_neural_feature_ablations summary
-```
+## Запуск
 
-Абляции B4 сохраняются в `experiments/b4_feature_ablations/`. Сравнения лучшего набора каждой модели с E5 и MiniLM сохраняются в `experiments/neural_feature_ablations/`. У обоих исследований есть метрики по дням, итоговая сводка и прогнозы по парам. Для нейросетевого расчёта нужны PyTorch с CUDA и Transformers. После загрузки весов можно запускать его с `HF_HUB_OFFLINE=1`.
+Понадобятся Python 3.12 и NVIDIA GPU с CUDA. Решение проверено на RTX 4060 Laptop с 8 ГБ VRAM. При первом запуске скачиваются веса энкодеров с Hugging Face.
 
-Абляция истории `item_id` на дне 4 использует сохранённые прогнозы B2 + MiniLM
-и B3 + E5 как контроль. Сводки и новые прогнозы сохраняются в
-`experiments/item_history_ablations/`.
+1. Положите `train.csv.gz`, `test.csv.gz` и `sample_submission.csv` из задания в `data/raw/`.
+2. Выполните из корня проекта в PowerShell:
 
-```powershell
-.\.venv\Scripts\python.exe -m scripts.experiments.run_item_history_ablations
-```
+   ```powershell
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe -m scripts.reproduce_submission
+   ```
 
-
-Каждая строка — один показ объявления. Объявления из одной выдачи имеют общий `search_id`.
-
-- `train.csv.gz` содержит признаки и метку `target`. В `test.csv.gz` есть те же признаки.
-- `search_id`, `item_id` — идентификаторы выдачи и объявления. `day` — день показа относительно начала периода.
-- `query` — поисковый запрос, `title` — заголовок объявления на момент показа. У отдельных показов текст может быть пропущен. Маркер `[скрыто]` обозначает удалённый фрагмент с контактной информацией или похожей записью.
-- `category` — код категории выдачи, `location_id` — код локации объявления. `price` — цена объявления, `item_age_days` — его возраст в днях.
-- `pctr` — скор открытия карточки.
-- `user_known` обозначает наличие идентификатора покупателя в исходных данных, `user_history_present` — наличие истории просмотров. История охватывает семь полных дней перед днём показа. Для test учитываются только просмотры, совершённые до начала тестового периода.
-- `user_views_7d`, `user_item_views_7d`, `user_logcat_views_7d` — количество просмотров всего, этого объявления и объявлений его логической категории.
-- `user_logcat_view_share_7d` — доля просмотров в логической категории. `user_item_hours_since_view` и `user_logcat_hours_since_view` — часы с последнего соответствующего просмотра.
-- `user_logcat_median_view_price_7d` — медианная цена среди просмотров в логической категории. `price_vs_user_logcat_median_7d` — натуральный логарифм отношения текущей цены к этой медиане.
-
-`target` — вес действия в течение 24 часов после показа. Значение 0 означает отсутствие открытия и контакта, 1 — открытие карточки без контакта, 3 — контакт, в том числе если карточку также открыли.
-
-## Как отправить решение
-
-Готовые отправки хранятся в `submissions/<имя версии>/`. Генератор
-записывает `submission.csv`, `submission-top10.txt` и `metadata.json`.
-В метаданных сохраняется SHA-256 упакованного текста. Для новой версии
-укажите новое имя папки.
-
-Чтобы обучить лучшую B2 на всём train и подготовить её отправку:
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.generate_submission --model b2_all_groups_tfidf --name b2-all-groups-tfidf-v1
-```
-
-Вариант B2 с MiniLM добавляет готовый нейросетевой скор из train и рассчитывает
-его для test с теми же весами. Для запуска нужен кэш признаков из эксперимента.
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.generate_submission --model b2_all_groups_tfidf_minilm --name b2-all-groups-tfidf-minilm-v1
-```
-
-Чтобы собрать отправку из готовых прогнозов в CSV или Parquet:
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.generate_submission --scores path/to/predictions.parquet --name my-model-v1
-```
-
-Для проверки на Stepik используйте текст из `submission-top10.txt`.
-
-### Ручная упаковка
-
-1. Скопируйте `sample_submission.csv` и запишите в `score` свой прогноз для каждой пары `search_id,item_id` из теста. Для каждой пары требуется одно конечное число. Чем выше скор, тем выше объявление в выдаче.
-2. Установите `numpy` и `pandas`. Упакуйте прогнозы командой ниже.
-3. Передайте текст из `submission-top10.txt` в шаг проверки решений.
-
-```bash
-python scripts/pack_submission.py submissions/submission.csv --candidates data/raw/test.csv.gz --output submissions/submission-top10.txt
-```
-
-Метрика — средний NDCG@10 по выдачам с действием. Вклад объявления на позиции i равен `target / log₂(i + 1)`, позиции отсчитываются от единицы. В каждой выдаче сумму вкладов делят на сумму при идеальном порядке. При равном прогнозе выше оказывается объявление с лексикографически меньшим `item_id`.
+Команда готовит данные, рассчитывает недостающие признаки и OOF-прогнозы, обучает модели и сохраняет `submission.csv` с колонками `search_id,item_id,score` и пакет `submission-top10.txt` в `submissions/ensemble-1-reproduced/`. Готовый кэш переиспользуется. Используйте `--name` для новой папки вывода. Для Stepik нужен `submission-top10.txt`. [Код обучения](scripts/reproduce_submission.py) · [Код формирования прогнозов](scripts/generate_submission.py) · [Код упаковки](scripts/pack_submission.py) · [Готовый пакет победителя](submissions/ensemble-1-stack-1a2741f170a9/submission-top10.txt)

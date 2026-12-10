@@ -1,0 +1,104 @@
+{
+  "ensemble": {
+    "ci95_high": 0.0011347689060127706,
+    "ci95_low": -0.0025026520804833654,
+    "contact_delta": 0.0019999369298717247,
+    "day_2": 0.3077023772058147,
+    "day_3": 0.2994323664611354,
+    "delta": -0.0006588146757471364,
+    "family": "rank",
+    "id": "c997baa98888",
+    "method": "rrf10",
+    "ndcg10": 0.29834615830660743,
+    "selection": 0.30357432375911786,
+    "shared_top10": 0.94592149330963,
+    "top10_sha256": "cfa33821fdaa95a0493a6c8f56eb36e6fc94a8e256bc7c7a01306bced79979e9",
+    "weights": {
+      "b2/ensemble_bge_add": 0.36125,
+      "b5/ensemble_bge_add": 0.36125,
+      "b5/trial_27": 0.15,
+      "text/bge": 0.1275
+    }
+  },
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "b2/ensemble_bge_add": {
+      "name": "b2/ensemble_bge_add",
+      "family": "b2",
+      "model": "b2_multiclass",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "bge"
+      ],
+      "directory": "experiments/reranker_feature_ablations/b2_multiclass/add_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b5/ensemble_bge_add": {
+      "name": "b5/ensemble_bge_add",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5",
+        "bge"
+      ],
+      "directory": "experiments/reranker_feature_ablations/b5_catboost_querysoftmax/add_bge",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    },
+    "b5/trial_27": {
+      "name": "b5/trial_27",
+      "family": "b5",
+      "model": "b5_catboost_querysoftmax",
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5"
+      ],
+      "directory": "experiments/b5_extended_tuning/oof/trial_27/seed_42",
+      "filename": "day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": {
+        "active_train_only": true,
+        "beta": 0.7593314333290393,
+        "border_count": 128,
+        "candidate": "trial_27",
+        "day_2": 0.30368538255798483,
+        "day_3": 0.2941275428086752,
+        "delta": 0.0012056298014949118,
+        "depth": 5,
+        "l2_leaf_reg": 6.384085726498905,
+        "learning_rate": 0.05616994573301324,
+        "ndcg10": 0.29891449718211055,
+        "one_hot_max_size": 10,
+        "sampling": "bayesian_default",
+        "trees": 400
+      }
+    },
+    "text/bge": {
+      "name": "text/bge",
+      "family": "text",
+      "model": "bge",
+      "recipe": "",
+      "encoders": [],
+      "directory": "",
+      "filename": "oof_day_{day}.parquet",
+      "contact_weight": 2,
+      "profile": null
+    }
+  },
+  "rows": 979632,
+  "searches": 29368,
+  "packed_sha256": "562b50314a35e77c49dd663cdb90f6547727b6029643587f34e860a1f9f511ce"
+}

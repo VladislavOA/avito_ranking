@@ -1,0 +1,63 @@
+{
+  "controls": {
+    "b2_multiclass": {
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm"
+      ],
+      "reference": "experiments\\neural_feature_ablations\\b2_multiclass\\all_groups_tfidf_plus_minilm"
+    },
+    "b5_catboost_querysoftmax": {
+      "recipe": "all_groups_tfidf",
+      "encoders": [
+        "minilm",
+        "e5"
+      ],
+      "reference": "experiments\\b5_feature_ablations\\b5_catboost_querysoftmax\\all_groups_tfidf_plus_minilm_e5",
+      "ndcg10": 0.2972411454273443
+    }
+  },
+  "days": [
+    2,
+    3,
+    4
+  ],
+  "gap_days": 1,
+  "variants": {
+    "replace_minilm_bge": [
+      "bge",
+      true
+    ],
+    "add_bge": [
+      "bge",
+      false
+    ],
+    "replace_minilm_tuned": [
+      "minilm_tuned",
+      true
+    ]
+  },
+  "inner_folds": 3,
+  "b2_params": {
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "thread_count": 6,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "b5_params": {
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "thread_count": 6,
+    "verbose": false,
+    "allow_writing_files": false,
+    "loss_function": "QuerySoftMax",
+    "task_type": "GPU",
+    "use_best_model": false
+  },
+  "cache": "b031c6be4036af0a"
+}

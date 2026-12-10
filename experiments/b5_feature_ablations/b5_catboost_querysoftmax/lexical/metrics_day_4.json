@@ -1,0 +1,10 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "lexical",
+  "tabular_recipe": "lexical",
+  "encoders": [],
+  "day": 4,
+  "runtime_seconds": 46.9,
+  "active_searches": 6397,
+  "ndcg10": 0.26968508547595393
+}

@@ -1,0 +1,10 @@
+{
+  "model": "b5_catboost_querysoftmax",
+  "recipe": "pctr",
+  "tabular_recipe": "pctr",
+  "encoders": [],
+  "day": 2,
+  "runtime_seconds": 15.9,
+  "active_searches": 5958,
+  "ndcg10": 0.27952780329070065
+}

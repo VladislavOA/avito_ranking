@@ -1,0 +1,16 @@
+{
+  "repo": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+  "day": 4,
+  "inner_folds": 3,
+  "split": "search_id_hash",
+  "outer_train_days": [
+    0,
+    1,
+    2
+  ],
+  "train_rows": 1965827,
+  "validation_rows": 646811,
+  "seed": 42,
+  "seconds": 509.0
+}
